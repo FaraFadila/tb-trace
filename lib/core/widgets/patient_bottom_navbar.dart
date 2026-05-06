@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:iconsax/iconsax.dart';
+import 'package:tb_trace/features/patient/patient_page.dart';
 
 class PatientBottomNavbar extends StatelessWidget {
   final int currentIndex;
